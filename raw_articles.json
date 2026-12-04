@@ -1,150 +1,192 @@
 {
   "techcrunch": [
     {
-      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-      "description": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-      "published_at": "Thu, 26 Nov 2026 20:03:54 +0000",
+      "title": "A former textile factory in Lithuania aims to become Europe\u2019s largest tech campus",
+      "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
+      "description": "Tech Zity Vilnius, a tech campus that has ambitions to become Europe\u2019s largest, officially opened its doors as Lithuania's burgeoning tech scene is scaling up.",
+      "published_at": "Fri, 04 Dec 2026 08:50:43 +0000",
       "source": "TechCrunch"
     },
     {
-      "title": "Is Alice Huang a spy or not?",
-      "url": "https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not/",
-      "description": "The central, still-unproven claim in the Nvidia scandal is that Alice Huang, the former Megaspeed exec with whom Nvidia CEO Jensen Huang had an extramarital affair, is a Chinese spy.",
-      "published_at": "Thu, 26 Nov 2026 20:00:00 +0000",
+      "title": "T. Rowe Price raises $880M for late-stage startups",
+      "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+      "description": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
+      "published_at": "Fri, 04 Dec 2026 00:38:56 +0000",
       "source": "TechCrunch"
     },
     {
-      "title": "X finally gets parental controls after 20 years",
-      "url": "https://techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years/",
-      "description": "Elon Musk's social network X has finally added parental controls for teenagers, giving parents and guardians a way to manage what their kids see on the platform.",
-      "published_at": "Thu, 26 Nov 2026 19:31:50 +0000",
+      "title": "Nvidia CEO Jensen Huang\u2019s credibility takes a beating in the Senate",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "description": "Senators from both parties challenged Nvidia CEO Jensen Huang\u2019s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+      "published_at": "Fri, 04 Dec 2026 00:35:52 +0000",
       "source": "TechCrunch"
     },
     {
-      "title": "A month with the iPhone Duo has changed how I use my phone",
-      "url": "https://techcrunch.com/2026/11/26/a-month-with-the-iphone-duo-has-changed-how-i-use-my-phone/",
-      "description": "From reading more books to breaking mindless scrolling habits, Apple's foldable has changed my daily routines in ways I didn't anticipate.",
-      "published_at": "Thu, 26 Nov 2026 17:00:00 +0000",
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "description": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+      "published_at": "Fri, 04 Dec 2026 00:14:12 +0000",
       "source": "TechCrunch"
     },
     {
-      "title": "Grand Theft Auto VI proves why efficiency isn\u2019t a virtue",
-      "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-      "description": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-      "published_at": "Thu, 26 Nov 2026 16:00:00 +0000",
+      "title": "Inference startup Baseten raises $3B at $30B valuation",
+      "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+      "description": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
+      "published_at": "Thu, 03 Dec 2026 23:49:46 +0000",
       "source": "TechCrunch"
     },
     {
-      "title": "S&P considers Nvidia credit downgrade over governance and \u2018key man\u2019 risks",
-      "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-      "description": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.",
-      "published_at": "Wed, 25 Nov 2026 22:44:32 +0000",
+      "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
+      "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
+      "description": "President Trump signaled that he supported a \"strong, tough, and concise\" probe into Nvidia, whose embattled CEO, Jensen Huang, has been a key Trump ally throughout his administration.",
+      "published_at": "Thu, 03 Dec 2026 22:46:02 +0000",
       "source": "TechCrunch"
     },
     {
-      "title": "FCC approves SpaceX plan to put AI data centers in space",
-      "url": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/",
-      "description": "The FCC dismissed some of the key concerns raised by opponents, including potential threats to scientific research, because the agency determined they fell outside its regulatory authority.",
-      "published_at": "Wed, 25 Nov 2026 20:56:44 +0000",
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "description": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+      "published_at": "Thu, 03 Dec 2026 22:22:38 +0000",
       "source": "TechCrunch"
     },
     {
-      "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-      "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-      "description": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.",
-      "published_at": "Wed, 25 Nov 2026 20:03:27 +0000",
+      "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
+      "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
+      "description": "One bank removed the offending data-collecting code after researchers found that it shared the Social Security number and personal information of bank account applicants with tech and advertising companies.",
+      "published_at": "Thu, 03 Dec 2026 22:10:01 +0000",
       "source": "TechCrunch"
     },
     {
-      "title": "Jensen Huang broke Nvidia\u2019s code of conduct, and his employees may not forget it",
-      "url": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
-      "description": "Most codes of conduct serve as a reflection of corporate culture. In Nvidia's case, that could have consequences.",
-      "published_at": "Wed, 25 Nov 2026 19:54:57 +0000",
+      "title": "Tesla and SpaceX aren\u2019t merging yet: \u2018We cannot guarantee that we will\u2019",
+      "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
+      "description": "Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robyn Denholm said.",
+      "published_at": "Thu, 03 Dec 2026 21:58:21 +0000",
       "source": "TechCrunch"
     },
     {
-      "title": "The canceled Tesla Cybertruck is the fastest-selling used truck in America",
-      "url": "https://techcrunch.com/2026/11/25/the-canceled-tesla-cybertruck-is-the-fastest-selling-used-truck-in-america/",
-      "description": "The Tesla Cybertruck was the fastest-selling used truck last month, averaging just 39.1 days on the market compared to 65.5 days for trucks overall.",
-      "published_at": "Wed, 25 Nov 2026 19:54:32 +0000",
+      "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
+      "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+      "description": "Every few months in 2026, Cognition has raised a mega-round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.",
+      "published_at": "Thu, 03 Dec 2026 21:43:28 +0000",
       "source": "TechCrunch"
     },
     {
-      "title": "Anthropic\u2019s Dario Amodei calls accusations of surrendering human control to AI \u2018absurd\u2019",
-      "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
-      "description": "Anthropic CEO Dario Amodei pushes back against rivals\u2019 accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model development.",
-      "published_at": "Wed, 25 Nov 2026 19:44:24 +0000",
+      "title": "The most important indicator in AI hasn\u2019t turned red yet",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "description": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+      "published_at": "Thu, 03 Dec 2026 19:59:55 +0000",
       "source": "TechCrunch"
     },
     {
-      "title": "1Password said hackers broke into its internal systems, but customer passwords are safe",
-      "url": "https://techcrunch.com/2026/11/25/1password-said-hackers-broke-into-its-internal-systems-but-customer-passwords-are-safe/",
-      "description": "The password manager maker said an attacker gained access to an employee's corporate account and took some information about customers.",
-      "published_at": "Wed, 25 Nov 2026 18:49:52 +0000",
+      "title": "Nvidia CEO Jensen Huang blamed supply chain \u2018leakages\u2019 for chip smuggling",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "description": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+      "published_at": "Thu, 03 Dec 2026 19:52:11 +0000",
       "source": "TechCrunch"
     },
     {
-      "title": "Want to buy your kid an AI toy this Christmas? Not in New York",
-      "url": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
-      "description": "New York has banned AI chatbot toys for five years as new research from Common Sense Media reveals troubling safety failures, including exposure to inappropriate content and risks to emotional development.",
-      "published_at": "Wed, 25 Nov 2026 18:11:46 +0000",
+      "title": "YouTube TV\u2019s base plan price is increasing by $7",
+      "url": "https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/",
+      "description": "The Google-owned company last raised YouTube TV\u2019s monthly price two years ago, when the cost went from $72.99 to $82.99.",
+      "published_at": "Thu, 03 Dec 2026 19:10:41 +0000",
       "source": "TechCrunch"
     },
     {
-      "title": "DOJ accuses former cyber executive of defrauding ransomware victims by secretly paying hackers",
-      "url": "https://techcrunch.com/2026/11/25/doj-accuses-former-cyber-executive-of-defrauding-ransomware-victims-by-secretly-paying-hackers/",
-      "description": "U.S. prosecutors accused the former executive of defrauding victims of ransomware by paying the hackers, charging victims more, and pocketing the difference.",
-      "published_at": "Wed, 25 Nov 2026 17:36:51 +0000",
+      "title": "Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain",
+      "url": "https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/",
+      "description": "Tesla is betting that the Cybercab will drive future growth, but that might come at the expense of existing customers.",
+      "published_at": "Thu, 03 Dec 2026 19:02:41 +0000",
       "source": "TechCrunch"
     },
     {
-      "title": "Character.AI\u2019s plan to auction off users\u2019 private chats challenged by state AGs",
-      "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
-      "description": "The proposed Character.ai bankruptcy sale includes sensitive personal data from more than 21 million U.S. accounts, including 2.1 million registered to minors, the state AGs said.",
-      "published_at": "Wed, 25 Nov 2026 17:35:58 +0000",
+      "title": "Google\u2019s newest app is a collaborative game builder, Pillowfort",
+      "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
+      "description": "Pillowfort will be available to users aged 18 and above at launch.",
+      "published_at": "Thu, 03 Dec 2026 18:00:00 +0000",
       "source": "TechCrunch"
     },
     {
-      "title": "X\u2019s latest update for creators focuses on vertical video",
-      "url": "https://techcrunch.com/2026/11/25/xs-latest-update-for-creators-focuses-on-vertical-video/",
-      "description": "As short-form video ramps up in popularity, X's new creation tools are part of its effort to compete with YouTube and Instagram.",
-      "published_at": "Wed, 25 Nov 2026 17:28:29 +0000",
+      "title": "Sorry, folks, you might not be your Spotify Wrapped Audio Twin\u2019s twin",
+      "url": "https://techcrunch.com/2026/12/03/sorry-folks-you-might-not-be-your-spotify-wrapped-audio-twins-twin/",
+      "description": "This might come as a heartbreak to anyone who thought their long-lost musical soulmate was out there looking for them, too. Turns out, they might be looking for someone else.",
+      "published_at": "Thu, 03 Dec 2026 17:40:44 +0000",
       "source": "TechCrunch"
     },
     {
-      "title": "WhatsApp now lets you schedule messages in group and individual chats",
-      "url": "https://techcrunch.com/2026/11/25/whatsapp-now-lets-you-schedule-messages-in-group-and-individual-chats/",
-      "description": "Users can schedule messages from 10 minutes later to after 14 days.",
-      "published_at": "Wed, 25 Nov 2026 16:57:51 +0000",
+      "title": "\u2018The board did not ask me to leave,\u2019 Jensen Huang says",
+      "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+      "description": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
+      "published_at": "Thu, 03 Dec 2026 17:36:34 +0000",
       "source": "TechCrunch"
     },
     {
-      "title": "Allstate suffers multiday tech outage ahead of Thanksgiving",
-      "url": "https://techcrunch.com/2026/11/25/allstate-suffers-multi-day-tech-outage-ahead-of-thanksgiving/",
-      "description": "The disruption comes at a particularly bad time for the insurance giant, as millions of Americans prepare to travel for the Thanksgiving holiday weekend.",
-      "published_at": "Wed, 25 Nov 2026 15:08:37 +0000",
+      "title": "Backbone expands into PC gaming and debuts its new PlayStation-style controller",
+      "url": "https://techcrunch.com/2026/12/03/backbone-expands-into-pc-gaming-and-debuts-its-new-playstation-style-controller/",
+      "description": "The company adds PC gaming and a $99.99 Backbone Neo, designed with Sony, to bring familiar PlayStation controls to its device.",
+      "published_at": "Thu, 03 Dec 2026 17:25:40 +0000",
       "source": "TechCrunch"
     },
     {
-      "title": "Todoist confirms 6% of customers\u2019 details were stolen in data breach",
-      "url": "https://techcrunch.com/2026/11/25/todoist-confirms-6-of-customers-details-were-stolen-in-data-breach/",
-      "description": "Todoist said a hacker gained access to its production systems and stole customer data, including email IDs, password hashes, and account creation dates.",
-      "published_at": "Wed, 25 Nov 2026 14:20:28 +0000",
+      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+      "description": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
+      "published_at": "Thu, 03 Dec 2026 16:40:08 +0000",
       "source": "TechCrunch"
     },
     {
-      "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
-      "url": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
-      "description": "Amazon and Meta are discussing a potential deal that would end a two-month-long blockade of Muse.",
-      "published_at": "Wed, 25 Nov 2026 14:10:18 +0000",
+      "title": "Aikido quadruples its valuation to $4B, becoming Europe\u2019s most valuable cybersecurity startup",
+      "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+      "description": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
+      "published_at": "Thu, 03 Dec 2026 16:27:49 +0000",
       "source": "TechCrunch"
     }
   ],
   "a16z": [
     {
+      "title": "Investing in Pure",
+      "url": "https://a16z.com/announcement/investing-in-pure/",
+      "description": "a16z perspective",
+      "published_at": "",
+      "source": "a16z"
+    },
+    {
       "title": "Investing in Embo",
       "url": "https://a16z.com/announcement/investing-in-embo/",
+      "description": "a16z perspective",
+      "published_at": "",
+      "source": "a16z"
+    },
+    {
+      "title": "Replay: How the Internet Happened | Chris Dixon & Brian McCullough (2018)",
+      "url": "https://a16z.com/podcast/replay-how-the-internet-happened-chris-dixon-brian-mccullough-2018/",
+      "description": "a16z perspective",
+      "published_at": "",
+      "source": "a16z"
+    },
+    {
+      "title": "The Professional Network Built for You and Your AI Agent",
+      "url": "https://a16z.com/podcast/the-professional-network-built-for-you-and-your-ai-agent/",
+      "description": "a16z perspective",
+      "published_at": "",
+      "source": "a16z"
+    },
+    {
+      "title": "Why AI Has DHH Working 16-Hour Days",
+      "url": "https://a16z.com/podcast/why-ai-has-dhh-working-16-hour-days/",
+      "description": "a16z perspective",
+      "published_at": "",
+      "source": "a16z"
+    },
+    {
+      "title": "Why Nick Bostrom Thinks Superintelligence Could End Aging",
+      "url": "https://a16z.com/podcast/why-nick-bostrom-thinks-superintelligence-could-end-aging/",
+      "description": "a16z perspective",
+      "published_at": "",
+      "source": "a16z"
+    },
+    {
+      "title": "What It Takes to Build an AI That Actually Knows You",
+      "url": "https://a16z.com/podcast/what-it-takes-to-build-an-ai-that-actually-knows-you/",
       "description": "a16z perspective",
       "published_at": "",
       "source": "a16z"
@@ -164,8 +206,64 @@
       "source": "a16z"
     },
     {
+      "title": "Can AI Learn to Improve Itself? | Recursive Self-Improvement",
+      "url": "https://a16z.com/podcast/can-ai-learn-to-improve-itself-recursive-self-improvement/",
+      "description": "a16z perspective",
+      "published_at": "",
+      "source": "a16z"
+    },
+    {
       "title": "Investing in First Person Labs",
       "url": "https://a16z.com/announcement/investing-in-first-person-labs/",
+      "description": "a16z perspective",
+      "published_at": "",
+      "source": "a16z"
+    },
+    {
+      "title": "What History Tells Us About the AI Revolution | Tyler Cowen & Alex Imas",
+      "url": "https://a16z.com/podcast/what-history-tells-us-about-the-ai-revolution-tyler-cowen-alex-imas/",
+      "description": "a16z perspective",
+      "published_at": "",
+      "source": "a16z"
+    },
+    {
+      "title": "What Breaks When You Scale 10x? | Zipline\u2019s Keller Cliffton",
+      "url": "https://a16z.com/podcast/what-breaks-when-you-scale-10x-ziplines-keller-cliffton/",
+      "description": "a16z perspective",
+      "published_at": "",
+      "source": "a16z"
+    },
+    {
+      "title": "From the Telephone to Modern Computing | James Gleick",
+      "url": "https://a16z.com/podcast/from-the-telephone-to-modern-computing-james-gleick/",
+      "description": "a16z perspective",
+      "published_at": "",
+      "source": "a16z"
+    },
+    {
+      "title": "Cyberattacks Used to Take Months. AI Can Do It in Minutes.",
+      "url": "https://a16z.com/podcast/cyberattacks-used-to-take-months-ai-can-do-it-in-minutes/",
+      "description": "a16z perspective",
+      "published_at": "",
+      "source": "a16z"
+    },
+    {
+      "title": "How AI Could Bring Halo and Other Classic Games Back to Life",
+      "url": "https://a16z.com/podcast/how-ai-could-bring-halo-and-other-classic-games-back-to-life/",
+      "description": "a16z perspective",
+      "published_at": "",
+      "source": "a16z"
+    },
+    {
+      "title": "Mike Volpi on Why AI Infrastructure Will Outlast the Hype Cycle",
+      "url": "https://a16z.com/podcast/mike-volpi-on-why-ai-infrastructure-will-outlast-the-hype-cycle/",
+      "description": "a16z perspective",
+      "published_at": "",
+      "source": "a16z"
+    },
+    {
+      "title": "Why HubSpot\u2019s Co-Founder Is Betting Against the SaaSpocalypse",
+      "url": "https://a16z.com/podcast/why-hubspots-co-founder-is-betting-against-the-saaspocalypse/",
       "description": "a16z perspective",
       "published_at": "",
       "source": "a16z"
@@ -178,106 +276,8 @@
       "source": "a16z"
     },
     {
-      "title": "How AI Is Turning Figma\u2019s Finance Team Into Builders",
-      "url": "https://a16z.com/podcast/how-ai-is-turning-figmas-finance-team-into-builders/",
-      "description": "a16z perspective",
-      "published_at": "",
-      "source": "a16z"
-    },
-    {
-      "title": "The New AI Agents That Shop, Plan, and Gossip",
-      "url": "https://a16z.com/podcast/the-new-ai-agents-that-shop-plan-and-gossip/",
-      "description": "a16z perspective",
-      "published_at": "",
-      "source": "a16z"
-    },
-    {
-      "title": "Investing in Phaze",
-      "url": "https://a16z.com/announcement/investing-in-phaze/",
-      "description": "a16z perspective",
-      "published_at": "",
-      "source": "a16z"
-    },
-    {
-      "title": "Andrew Huberman on Focus, Energy, and Performing at Your Best",
-      "url": "https://a16z.com/podcast/andrew-huberman-on-focus-energy-and-performing-at-your-best/",
-      "description": "a16z perspective",
-      "published_at": "",
-      "source": "a16z"
-    },
-    {
-      "title": "What iPhone Packaging Reveals About the Robotics Opportunity",
-      "url": "https://a16z.com/podcast/what-iphone-packaging-reveals-about-the-robotics-opportunity/",
-      "description": "a16z perspective",
-      "published_at": "",
-      "source": "a16z"
-    },
-    {
-      "title": "Investing in Tutor Intelligence",
-      "url": "https://a16z.com/announcement/investing-in-tutor-intelligence/",
-      "description": "a16z perspective",
-      "published_at": "",
-      "source": "a16z"
-    },
-    {
-      "title": "How Bending Spoons Built a $20 Billion Compounder | Luca Ferrari",
-      "url": "https://a16z.com/podcast/how-bending-spoons-built-a-20-billion-compounder-luca-ferrari/",
-      "description": "a16z perspective",
-      "published_at": "",
-      "source": "a16z"
-    },
-    {
-      "title": "Can AI Fix Professional Networking? | Inside Cosign",
-      "url": "https://a16z.com/podcast/can-ai-fix-professional-networking-inside-cosign/",
-      "description": "a16z perspective",
-      "published_at": "",
-      "source": "a16z"
-    },
-    {
-      "title": "Why AI Could Turn Small Law Firms Into Billion-Dollar Businesses",
-      "url": "https://a16z.com/podcast/why-ai-could-turn-small-law-firms-into-billion-dollar-businesses/",
-      "description": "a16z perspective",
-      "published_at": "",
-      "source": "a16z"
-    },
-    {
-      "title": "The Startups Rebuilding American Industry | The AD50",
-      "url": "https://a16z.com/podcast/the-startups-rebuilding-american-industry-the-ad50/",
-      "description": "a16z perspective",
-      "published_at": "",
-      "source": "a16z"
-    },
-    {
-      "title": "Mark Cuban on Why AI Could Turn Solo Founders Into Trillionaires",
-      "url": "https://a16z.com/podcast/mark-cuban-on-why-ai-could-turn-solo-founders-into-trillionaires/",
-      "description": "a16z perspective",
-      "published_at": "",
-      "source": "a16z"
-    },
-    {
-      "title": "The AI School Kids Love More Than Vacation | Alpha School\u2019s Joe Liemandt",
-      "url": "https://a16z.com/podcast/the-ai-school-kids-love-more-than-vacation-alpha-schools-joe-liemandt/",
-      "description": "a16z perspective",
-      "published_at": "",
-      "source": "a16z"
-    },
-    {
-      "title": "OpenAI: When AI Agents Use Computers Faster Than You",
-      "url": "https://a16z.com/podcast/openai-when-ai-agents-use-computers-faster-than-you/",
-      "description": "a16z perspective",
-      "published_at": "",
-      "source": "a16z"
-    },
-    {
-      "title": "The New Startup Playbook | Box CEO Aaron Levie",
-      "url": "https://a16z.com/podcast/the-new-startup-playbook-box-ceo-aaron-levie/",
-      "description": "a16z perspective",
-      "published_at": "",
-      "source": "a16z"
-    },
-    {
-      "title": "The New Startup Playbook | Box CEO Aaron Levie",
-      "url": "https://a16z.com/podcast/the-new-startup-playbook-box-ceo-aaron-levie-2/",
+      "title": "Scott Kupor on Building a16z and Rebuilding the Federal Workforce",
+      "url": "https://a16z.com/podcast/scott-kupor-on-building-a16z-and-rebuilding-the-federal-workforce/",
       "description": "a16z perspective",
       "published_at": "",
       "source": "a16z"
@@ -286,286 +286,356 @@
   "sequoia": [],
   "ycombinator": [
     {
-      "title": "Holy shit holy shit holy shit holy shit: The magnitude of what\u2019s now happening",
-      "url": "https://scottaaronson.blog/?p=10379",
-      "description": "HN front page \u00b7 2004 points",
-      "published_at": "2026-11-25T19:11:27+00:00",
+      "title": "Prelude 9B open European model",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "description": "HN front page \u00b7 904 points",
+      "published_at": "2026-12-03T17:32:51+00:00",
       "source": "Y Combinator"
     },
     {
-      "title": "Tell HN: Happy Thanksgiving",
-      "url": "https://news.ycombinator.com/item?id=50655664",
-      "description": "HN front page \u00b7 639 points",
-      "published_at": "2026-11-26T14:26:54+00:00",
+      "title": "Rex is now available to everyone",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "description": "HN front page \u00b7 885 points",
+      "published_at": "2026-12-03T17:20:53+00:00",
       "source": "Y Combinator"
     },
     {
-      "title": "Intel One Mono font (2023)",
-      "url": "https://github.com/intel/intel-one-mono",
-      "description": "HN front page \u00b7 482 points",
-      "published_at": "2026-11-26T10:11:01+00:00",
+      "title": "Cloudflare will be fully post-quantum in 2027",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "description": "HN front page \u00b7 859 points",
+      "published_at": "2026-12-03T12:26:38+00:00",
       "source": "Y Combinator"
     },
     {
-      "title": "Nextcloud Office Desktop app",
-      "url": "https://nextcloud.com/blog/euro-office-comes-to-your-desktop-with-the-nextcloud-office-desktop-app/",
-      "description": "HN front page \u00b7 408 points",
-      "published_at": "2026-11-26T11:50:49+00:00",
+      "title": "Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "description": "HN front page \u00b7 732 points",
+      "published_at": "2026-12-04T02:12:12+00:00",
       "source": "Y Combinator"
     },
     {
-      "title": "AI made self-hosting fun again",
-      "url": "https://janlukas.blog/posts/ai-self-hosting",
-      "description": "HN front page \u00b7 402 points",
-      "published_at": "2026-11-26T21:47:45+00:00",
+      "title": "How far behind are open-weight models?",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "description": "HN front page \u00b7 679 points",
+      "published_at": "2026-12-03T16:22:57+00:00",
       "source": "Y Combinator"
     },
     {
-      "title": "AMD-specific fork of llama.cpp",
-      "url": "https://devnull.land/amd-specific-llama-cpp",
-      "description": "HN front page \u00b7 301 points",
-      "published_at": "2026-11-26T17:11:29+00:00",
+      "title": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "description": "HN front page \u00b7 611 points",
+      "published_at": "2026-12-04T00:55:48+00:00",
       "source": "Y Combinator"
     },
     {
-      "title": "YouTube Ad Punisher \u2013 Auto-reloads YouTube pages when an ad plays",
-      "url": "https://github.com/antonpictures/youtube-punisher",
-      "description": "HN front page \u00b7 297 points",
-      "published_at": "2026-11-26T17:36:47+00:00",
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "description": "HN front page \u00b7 508 points",
+      "published_at": "2026-12-03T15:52:34+00:00",
       "source": "Y Combinator"
     },
     {
-      "title": "OpenAI may be in cost control mode",
-      "url": "https://micjm.com/blog/openai-is-in-cost-control-mode/",
-      "description": "HN front page \u00b7 297 points",
-      "published_at": "2026-11-26T07:33:12+00:00",
+      "title": "Laravel for COBOL",
+      "url": "https://github.com/pihedy/laravel-cobol",
+      "description": "HN front page \u00b7 443 points",
+      "published_at": "2026-12-03T16:37:44+00:00",
       "source": "Y Combinator"
     },
     {
-      "title": "Kamil Khan Mumtaz: Pakistani architect, admired at home, almost invisible abroad",
-      "url": "https://worksinprogress.co/issue/the-greatest-architect-youve-never-heard-of-is-in-pakistan/",
-      "description": "HN front page \u00b7 281 points",
-      "published_at": "2026-11-26T21:08:05+00:00",
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "description": "HN front page \u00b7 442 points",
+      "published_at": "2026-12-03T18:29:02+00:00",
       "source": "Y Combinator"
     },
     {
-      "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
-      "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
-      "description": "HN front page \u00b7 271 points",
-      "published_at": "2026-11-26T09:44:23+00:00",
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "description": "HN front page \u00b7 341 points",
+      "published_at": "2026-12-03T20:30:54+00:00",
       "source": "Y Combinator"
     },
     {
-      "title": "Moat: OpenRouter replacement",
-      "url": "https://commandcode.ai/moat",
-      "description": "HN front page \u00b7 259 points",
-      "published_at": "2026-11-26T06:32:48+00:00",
+      "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
+      "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+      "description": "HN front page \u00b7 313 points",
+      "published_at": "2026-12-03T21:41:18+00:00",
       "source": "Y Combinator"
     },
     {
-      "title": "CTO of 'RansomwareHelp' indicted for wire fraud",
-      "url": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
-      "description": "HN front page \u00b7 230 points",
-      "published_at": "2026-11-26T17:47:45+00:00",
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "description": "HN front page \u00b7 263 points",
+      "published_at": "2026-12-04T05:16:56+00:00",
       "source": "Y Combinator"
     },
     {
-      "title": "An algebraic quantization of gravity from the null cone",
-      "url": "https://arxiv.org/abs/2611.34924",
-      "description": "HN front page \u00b7 224 points",
-      "published_at": "2026-11-26T05:37:51+00:00",
+      "title": "Jensen Huang\u2019s defiant approach during appearance before Senate committee",
+      "url": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
+      "description": "HN front page \u00b7 235 points",
+      "published_at": "2026-12-03T23:09:47+00:00",
       "source": "Y Combinator"
     },
     {
-      "title": "The USAID Files",
-      "url": "https://reclaimthenet.org/usaid-files",
-      "description": "HN front page \u00b7 180 points",
-      "published_at": "2026-11-25T23:15:52+00:00",
+      "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
+      "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
+      "description": "HN front page \u00b7 229 points",
+      "published_at": "2026-12-02T21:04:24+00:00",
       "source": "Y Combinator"
     },
     {
-      "title": "Company Culture = Slack Emoji \u00f7 \u221aHeadcount",
-      "url": "https://lia.mg/posts/measuring-company-culture-with-slack-emoji/",
-      "description": "HN front page \u00b7 163 points",
-      "published_at": "2026-11-26T20:49:49+00:00",
+      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+      "description": "HN front page \u00b7 225 points",
+      "published_at": "2026-12-04T04:14:12+00:00",
       "source": "Y Combinator"
     },
     {
-      "title": "Curiosity Is No Solo Act",
-      "url": "https://thereader.mitpress.mit.edu/curiosity-is-no-solo-act/",
-      "description": "HN front page \u00b7 136 points",
-      "published_at": "2026-11-25T00:37:07+00:00",
+      "title": "Launching S3 Wormhole",
+      "url": "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html",
+      "description": "HN front page \u00b7 215 points",
+      "published_at": "2026-12-02T21:15:08+00:00",
       "source": "Y Combinator"
     },
     {
-      "title": "Show HN: Three Linux VMs in a browser tab, each running a different browser",
-      "url": "https://michidk.github.io/sidebyside/",
-      "description": "HN front page \u00b7 119 points",
-      "published_at": "2026-11-26T15:00:06+00:00",
+      "title": "Steller's sea cow: First historical extinction of a marine mammal at human hands",
+      "url": "https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html",
+      "description": "HN front page \u00b7 186 points",
+      "published_at": "2026-12-01T10:17:41+00:00",
       "source": "Y Combinator"
     },
     {
-      "title": "Hard Drive pricing has gotten bad",
-      "url": "https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up/",
-      "description": "HN front page \u00b7 111 points",
-      "published_at": "2026-11-27T01:13:49+00:00",
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "description": "HN front page \u00b7 172 points",
+      "published_at": "2026-12-04T07:24:44+00:00",
       "source": "Y Combinator"
     },
     {
-      "title": "Rvoip: VoIP stack in Rust",
-      "url": "https://github.com/eisenzopf/rvoip",
-      "description": "HN front page \u00b7 101 points",
-      "published_at": "2026-11-26T19:18:09+00:00",
+      "title": "How to hard-fork to save most funds in a quantum emergency (2024)",
+      "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
+      "description": "HN front page \u00b7 169 points",
+      "published_at": "2026-12-03T20:15:19+00:00",
       "source": "Y Combinator"
     },
     {
-      "title": "Discovery of curse ritual in trash dump surprises Egyptologist",
-      "url": "https://phys.org/news/2026-11-discovery-curse-ritual-trash-dump.html",
-      "description": "HN front page \u00b7 99 points",
-      "published_at": "2026-11-23T21:18:49+00:00",
+      "title": "Flux 3.1 Image",
+      "url": "https://bfl.ai/blog/flux-3-1",
+      "description": "HN front page \u00b7 157 points",
+      "published_at": "2026-12-03T18:30:20+00:00",
       "source": "Y Combinator"
     }
   ],
   "mit_review": [
     {
-      "title": "The Download: Better bionic hands and AI\u2019s natural-gas boom",
-      "url": "https://www.technologyreview.com/2026/11/26/1149934/the-download-better-bionic-hands-ai-natural-gas-boom/",
-      "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The next generation of bionic hands is here\u2014and they can feel Avi Davidson lost his left hand as a teenager. Since then, he&#8217;s cycled through a few prosthetics. But his latest&#8230;",
-      "published_at": "Thu, 26 Nov 2026 13:10:00 +0000",
+      "title": "Here\u2019s how AI is hijacking the drug industry from the inside",
+      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "description": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: \u201cI am the captain now.\u201d Lately, Anthropic, the frontier AI lab that went public in history\u2019s largest stock offering, seems to be making a similar statement to the drug industry. Its CEO, Dario&#8230;",
+      "published_at": "Fri, 04 Dec 2026 10:00:00 +0000",
       "source": "MIT Technology Review"
     },
     {
-      "title": "The next generation of bionic hands is here\u2014and they can feel",
-      "url": "https://www.technologyreview.com/2026/11/26/1149923/the-next-generation-of-bionic-hands-is-here-and-they-can-feel/",
-      "description": "Avi Davidson lost his left hand as a teenager. Since then, he\u2019s cycled through a few prosthetics. But his latest is different\u2014it\u2019s wired up to nerves in the upper part of his forearm and allows him to feel pressure. For the first time in years, he can use his left limb to handle delicate objects&#8230;",
-      "published_at": "Thu, 26 Nov 2026 09:59:00 +0000",
+      "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+      "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+      "description": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet\u2019s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propulsion system that can scoop up Earth\u2019s wispy atmosphere and use it&#8230;",
+      "published_at": "Fri, 04 Dec 2026 10:00:00 +0000",
       "source": "MIT Technology Review"
     },
     {
-      "title": "How data centers are driving a US natural-gas boom",
-      "url": "https://www.technologyreview.com/2026/11/25/1149836/data-centers-gas-power-plants/",
-      "description": "In May 2025, my colleague David Rotman wrote a feature story describing how AI could keep us dependent on natural gas. Just 18 months later, I\u2019ve lost count of how many times he\u2019s already been proved right. Sure, it\u2019s technically possible to meet the world\u2019s rising electricity demand with other power sources, including renewables like&#8230;",
-      "published_at": "Wed, 25 Nov 2026 17:00:00 +0000",
+      "title": "Rethinking governance for AI at scale",
+      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "description": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint&#8230;",
+      "published_at": "Thu, 03 Dec 2026 14:00:00 +0000",
       "source": "MIT Technology Review"
     },
     {
-      "title": "The Download: AI swamping open records, and firefighting for permafrost",
-      "url": "https://www.technologyreview.com/2026/11/25/1149808/the-download-ai-open-records-permafrost-fires/",
-      "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI is straining America\u2019s open records systems AI has intensified investors&#8217; interest in public records. Over the last few years, venture-backed startups have raised upwards of $100 million to collect data&#8230;",
-      "published_at": "Wed, 25 Nov 2026 13:10:00 +0000",
+      "title": "Building for two complementary modes of AI work",
+      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "description": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,&#8230;",
+      "published_at": "Thu, 03 Dec 2026 14:00:00 +0000",
       "source": "MIT Technology Review"
     },
     {
-      "title": "AI is straining America\u2019s open records systems",
-      "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
-      "description": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town\u2019s zoning supervisor and presiding elections officer. During morning office hours at the town hall\u2014a wood-frame structure built as a church in 1858\u2014he also fielded public records requests. Recently, he&#8230;",
-      "published_at": "Wed, 25 Nov 2026 10:00:00 +0000",
+      "title": "The Download: A renewables power couple and encryption alarm bells",
+      "url": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
+      "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How renewables can work together for cheaper power \u2014Casey Crownhart A partnership can be a beautiful thing, especially when each member\u2019s strengths complement the other\u2019s. I\u2019m thinking peanut butter and jelly,&#8230;",
+      "published_at": "Thu, 03 Dec 2026 13:10:00 +0000",
       "source": "MIT Technology Review"
     },
     {
-      "title": "The Download: AI\u2019s gas power boom and a consciousness reality check",
-      "url": "https://www.technologyreview.com/2026/11/24/1149669/the-download-data-centers-gas-ai-consciousness/",
-      "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Data centers are getting their own natural gas power plants One of the biggest obstacles to building a data center is getting approval to connect to the grid, a wait that&#8230;",
-      "published_at": "Tue, 24 Nov 2026 13:10:00 +0000",
+      "title": "How renewables can work together for cheaper power",
+      "url": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
+      "description": "A partnership can be a beautiful thing, especially when each member\u2019s strengths complement the other\u2019s. I\u2019m thinking peanut butter and jelly, Thelma and Louise, and\u2014of course\u2014wind and solar power. Famously, the sun doesn\u2019t always shine and the wind doesn\u2019t always blow, so these key renewable resources don\u2019t produce electricity constantly. But wind and solar are&#8230;",
+      "published_at": "Wed, 02 Dec 2026 17:01:00 +0000",
       "source": "MIT Technology Review"
     },
     {
-      "title": "Data centers are getting their own natural gas power plants",
-      "url": "https://www.technologyreview.com/2026/11/24/1149622/data-centers-natural-gas/",
-      "description": "One of the biggest roadblocks to starting up a data center is getting approval to connect to the electric grid\u2014a wait that could last as long as a decade. Some developers aren\u2019t willing to wait and are instead opting to build their own off-grid, or behind-the-meter, gas power plants to fuel the AI boom.&#160;&#160; xAI\u2019s&#8230;",
-      "published_at": "Tue, 24 Nov 2026 11:00:00 +0000",
+      "title": "The Download: Nvidia\u2019s chip smuggling admission and the noise hurting animals",
+      "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
+      "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia&#8217;s chips were being diverted to China, Jensen Huang yesterday acknowledged for the first time that&#8230;",
+      "published_at": "Wed, 02 Dec 2026 13:10:00 +0000",
       "source": "MIT Technology Review"
     },
     {
-      "title": "A legendary philosopher isn\u2019t buying Anthropic\u2019s consciousness argument",
-      "url": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/",
-      "description": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,\u00a0sign up here. Before going public last week, Anthropic named the possibility that AI could be conscious or sentient as a risk factor for anyone investing. Given \u201cthe way we approach model sentience and moral&#8230;",
-      "published_at": "Mon, 23 Nov 2026 17:36:08 +0000",
+      "title": "Roundtables: What\u2019s Working, What\u2019s Changing, What\u2019s Next in 2027",
+      "url": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+      "description": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what\u2019s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Grace Huckins as they dissect what happened and look&#8230;",
+      "published_at": "Wed, 02 Dec 2026 10:00:00 +0000",
       "source": "MIT Technology Review"
     },
     {
-      "title": "The Download: AI\u2019s judgment problem and carbon removal\u2019s crop threat",
-      "url": "https://www.technologyreview.com/2026/11/23/1149548/the-download-ai-judgment-problem-carbon-removal-crop-threat/",
-      "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The most misunderstood graph in AI just got a major update A new report from the AI evaluation nonprofit METR finds that some capabilities are improving exponentially\u2014but models aren\u2019t as good&#8230;",
-      "published_at": "Mon, 23 Nov 2026 13:10:00 +0000",
+      "title": "Building the next cognitive network",
+      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+      "description": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable\u2014perfect for mathematical logic, spreadsheets, and database management. But today\u2019s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently unpredictable, continuous, and approximate.&#8230;",
+      "published_at": "Tue, 01 Dec 2026 15:00:00 +0000",
       "source": "MIT Technology Review"
     },
     {
-      "title": "Why using rocks for carbon removal could eventually reduce crop growth",
-      "url": "https://www.technologyreview.com/2026/11/23/1149392/why-using-rocks-for-carbon-removal-could-eventually-reduce-crop-growth/",
-      "description": "Tech companies are investing a lot of hope and money in rocks. Google, Microsoft, and others have committed hundreds of millions of dollars to get startups to spread crushed basalt, olivine, or other alkaline materials across farms, in an effort to capture carbon from the air and lock it away. A number of influential models&#8230;",
-      "published_at": "Mon, 23 Nov 2026 11:00:00 +0000",
+      "title": "The Download: AI\u2019s impacts on cryptography and medicine",
+      "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
+      "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Anthropic\u2019s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in cryptography with potential implications for algorithms that secure data against quantum&#8230;",
+      "published_at": "Tue, 01 Dec 2026 13:10:00 +0000",
       "source": "MIT Technology Review"
     }
   ],
   "producthunt": [],
   "hf_papers": [
     {
-      "title": "Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability",
-      "url": "https://huggingface.co/papers/2611.34051",
+      "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
+      "url": "https://huggingface.co/papers/2611.41659",
       "description": "AI/ML research paper",
       "published_at": "",
       "source": "Hugging Face Papers"
     },
     {
-      "title": "ProxyGenBench: Benchmarking Proxy-Guided Video Generation",
-      "url": "https://huggingface.co/papers/2611.34457",
+      "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
+      "url": "https://huggingface.co/papers/2612.05086",
       "description": "AI/ML research paper",
       "published_at": "",
       "source": "Hugging Face Papers"
     },
     {
-      "title": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
-      "url": "https://huggingface.co/papers/2611.34232",
+      "title": "Recurloop Transformer: Superposition Across Depth and Tokens",
+      "url": "https://huggingface.co/papers/2612.03907",
       "description": "AI/ML research paper",
       "published_at": "",
       "source": "Hugging Face Papers"
     },
     {
-      "title": "ShowNow: Fine-Grained Speculative Streaming for Responsive World Models",
-      "url": "https://huggingface.co/papers/2611.34693",
+      "title": "PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
+      "url": "https://huggingface.co/papers/2612.00725",
       "description": "AI/ML research paper",
       "published_at": "",
       "source": "Hugging Face Papers"
     },
     {
-      "title": "StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation",
-      "url": "https://huggingface.co/papers/2611.34290",
+      "title": "Agentic Geometric Perception",
+      "url": "https://huggingface.co/papers/2612.06322",
       "description": "AI/ML research paper",
       "published_at": "",
       "source": "Hugging Face Papers"
     },
     {
-      "title": "DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents",
-      "url": "https://huggingface.co/papers/2611.34852",
+      "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
+      "url": "https://huggingface.co/papers/2612.05163",
       "description": "AI/ML research paper",
       "published_at": "",
       "source": "Hugging Face Papers"
     },
     {
-      "title": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
-      "url": "https://huggingface.co/papers/2611.34813",
+      "title": "USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation",
+      "url": "https://huggingface.co/papers/2612.03411",
       "description": "AI/ML research paper",
       "published_at": "",
       "source": "Hugging Face Papers"
     },
     {
-      "title": "Reading, Not Adapting: Unlocking Frozen Visual Knowledge for AI-Generated Image Detection",
-      "url": "https://huggingface.co/papers/2611.34719",
+      "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
+      "url": "https://huggingface.co/papers/2612.05524",
       "description": "AI/ML research paper",
       "published_at": "",
       "source": "Hugging Face Papers"
     },
     {
-      "title": "Decision-Native Multimodal Clinical Modeling via Anatomical Grounding and Confidence Calibration",
-      "url": "https://huggingface.co/papers/2611.32993",
+      "title": "Grounded Policy Learning for Computer Use Agents",
+      "url": "https://huggingface.co/papers/2612.04357",
       "description": "AI/ML research paper",
       "published_at": "",
       "source": "Hugging Face Papers"
     },
     {
-      "title": "Previous",
-      "url": "https://huggingface.co/papers/date/2026-11-26",
+      "title": "WBench-Long: Benchmarking Interactive World Models from Minute to Hour",
+      "url": "https://huggingface.co/papers/2612.05396",
+      "description": "AI/ML research paper",
+      "published_at": "",
+      "source": "Hugging Face Papers"
+    },
+    {
+      "title": "Rethinking Active Perception with Passive VLMs",
+      "url": "https://huggingface.co/papers/2612.03306",
+      "description": "AI/ML research paper",
+      "published_at": "",
+      "source": "Hugging Face Papers"
+    },
+    {
+      "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
+      "url": "https://huggingface.co/papers/2612.06137",
+      "description": "AI/ML research paper",
+      "published_at": "",
+      "source": "Hugging Face Papers"
+    },
+    {
+      "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
+      "url": "https://huggingface.co/papers/2612.05986",
+      "description": "AI/ML research paper",
+      "published_at": "",
+      "source": "Hugging Face Papers"
+    },
+    {
+      "title": "AirViewCars: Aerial Views for Active Fine-Grained Vehicle Recognition",
+      "url": "https://huggingface.co/papers/2612.05439",
+      "description": "AI/ML research paper",
+      "published_at": "",
+      "source": "Hugging Face Papers"
+    },
+    {
+      "title": "Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?",
+      "url": "https://huggingface.co/papers/2612.05675",
+      "description": "AI/ML research paper",
+      "published_at": "",
+      "source": "Hugging Face Papers"
+    },
+    {
+      "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
+      "url": "https://huggingface.co/papers/2612.02821",
+      "description": "AI/ML research paper",
+      "published_at": "",
+      "source": "Hugging Face Papers"
+    },
+    {
+      "title": "TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic Urban Reconstruction",
+      "url": "https://huggingface.co/papers/2612.04347",
+      "description": "AI/ML research paper",
+      "published_at": "",
+      "source": "Hugging Face Papers"
+    },
+    {
+      "title": "Native Autoregressive Few-step Video Diffusion Model",
+      "url": "https://huggingface.co/papers/2612.04334",
+      "description": "AI/ML research paper",
+      "published_at": "",
+      "source": "Hugging Face Papers"
+    },
+    {
+      "title": "Programmatic Multimodal Memory: Learning to Read Long Videos with Code",
+      "url": "https://huggingface.co/papers/2611.41408",
+      "description": "AI/ML research paper",
+      "published_at": "",
+      "source": "Hugging Face Papers"
+    },
+    {
+      "title": "Compatible Multimodal Continual Learning Across Model Upgrades",
+      "url": "https://huggingface.co/papers/2612.05233",
       "description": "AI/ML research paper",
       "published_at": "",
       "source": "Hugging Face Papers"
